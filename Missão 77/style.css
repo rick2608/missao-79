@@ -1,0 +1,13 @@
+.caixa1{
+    color: blueviolet;
+    display: flex;
+    background-color: black;
+    width: 1895px;
+    height: max-content;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    flex-wrap: nowrap;
+    flex-direction: column;
+    border-radius: 1%;
+}
